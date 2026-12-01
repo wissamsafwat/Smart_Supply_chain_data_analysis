@@ -170,7 +170,13 @@ The data model follows a clean **Star Schema** centered on `Fact_Orders` connect
 Smart_Supply_chain_data_analysis/
 │
 ├── README.md
-├── DataCo_Supply_Chain_Dashboard.pbix
+├── Supply_Chain_Performance_Dashboard.pbix
+├── Final_ProjectDB.sql
+├── Customer Analysis.docx
+│
+├── cleaned data/
+├── original uncleaned data/
+├── Old Versions/
 │
 └── Images/
     ├── Project Roadmap.jpg
