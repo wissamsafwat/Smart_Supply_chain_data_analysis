@@ -219,7 +219,7 @@ Diagnoses the 54.8% late delivery rate across shipping modes, comparing schedule
 ---
 
 ## Team Contributions (`YAT792A_CAI5_DAT1_S2` — Team 3)
-- **Wissam Safwat (Team Leader):** Project management, task distribution, data cleaning, Executive Summary page, and video demonstration.
+- **Wissam Safwat (Team Leader):** Project management, task distribution, data cleaning, Executive Summary page, presentation, video demonstration, and README file.
 - **Ganna Mohamed:** SQL Server database setup & queries, data cleaning, main dashboard layout, and Customer Analysis page.
 - **Marwan Hatem:** Data cleaning, Orders Analysis page, and consolidating/linking all dashboard modules into the final Power BI file.
 - **Rahma Ashraf:** Data cleaning, Shipment Tracking page, and project documentation.
